@@ -72,7 +72,7 @@ STOCKS = {
         "name": "Persistent Systems",
         "sector": "IT Services",
         "notes": "listed 6 Apr 2010; bonus 2015 and split 2024 must NOT appear as crashes",
-        "tags": ["Midselect", "NiftyMidcap50", "MidSmallITTelecom"],
+        "tags": ["Midselect", "NiftyMidcap50", "MidSmallITTelecom", "NiftyIT"],
     },
     "INDHOTEL.NS": {
         "name": "Indian Hotels (IHCL)",
@@ -1015,7 +1015,7 @@ STOCKS = {
         "name": "Wipro",
         "sector": "Technology",
         "notes": "long history",
-        "tags": ["NiftyNext50"],
+        "tags": ["NiftyNext50", "NiftyIT"],
     },
     "UNIONBANK.NS": {
         "name": "Union Bank of India",
@@ -1099,7 +1099,7 @@ STOCKS = {
         "name": "LTM (LTIMindtree)",
         "sector": "Technology",
         "notes": "listed 21 Jul 2016 (former NSE symbols LTIM, LTI)",
-        "tags": ["NiftyNext50"],
+        "tags": ["NiftyNext50", "NiftyIT"],
     },
     "TATACAP.NS": {
         "name": "Tata Capital",
@@ -2179,7 +2179,7 @@ STOCKS = {
         "name": "Coforge",
         "sector": "Technology",
         "notes": "listed 30 Aug 2004 (former NSE symbol NIITTECH)",
-        "tags": ["MidSmallITTelecom"],
+        "tags": ["MidSmallITTelecom", "NiftyIT"],
     },
     "HEXT.NS": {
         "name": "Hexaware Technologies",
@@ -2209,7 +2209,7 @@ STOCKS = {
         "name": "Mphasis",
         "sector": "Technology",
         "notes": "long history (former NSE symbols MPHASISBFL, BFLSOFTWAR)",
-        "tags": ["MidSmallITTelecom"],
+        "tags": ["MidSmallITTelecom", "NiftyIT"],
     },
     "NETWEB.NS": {
         "name": "Netweb Technologies India",
@@ -2221,7 +2221,7 @@ STOCKS = {
         "name": "Oracle Financial Services Software",
         "sector": "Technology",
         "notes": "long history (former NSE symbol I-FLEX)",
-        "tags": ["MidSmallITTelecom"],
+        "tags": ["MidSmallITTelecom", "NiftyIT"],
     },
     "SAGILITY.NS": {
         "name": "Sagility",
@@ -2463,13 +2463,25 @@ STOCKS = {
         "notes": "listed 10 Mar 2016 (former NSE symbol SEQUENT)",
         "tags": ["Pharma"],
     },
+    "HCLTECH.NS": {
+        "name": "HCL Technologies",
+        "sector": "Technology",
+        "notes": "long history",
+        "tags": ["NiftyIT"],
+    },
+    "INFY.NS": {
+        "name": "Infosys",
+        "sector": "Technology",
+        "notes": "long history (former NSE symbol INFOSYSTCH)",
+        "tags": ["NiftyIT"],
+    },
 }
 
 
 # Stock tags: the sidebar Tag option shows "ALL" (every stock above) or one tag's stocks.
 # A stock belongs to a tag when the tag's name is in its "tags" list.
 TAG_ALL = "ALL"
-TAGS = [TAG_ALL, "Midselect", "Smallcap", "AlphaQVLowVol", "Hospitals", "Energy", "TataGroup", "PrivateBank", "Tourism", "Hotels", "Metal", "NiftyNext50", "NonCyclicalConsumer", "OilGas", "CapitalMarket", "Shipping", "Infra", "Cement", "Spirits", "Luxury", "LifestyleFashion", "AutomationRobotics", "GoldLending", "ConsumerLoans", "HousingLargeTicketFinance", "MSMEMicrofinance", "ConsumerFinance", "NiftyMidcap50", "NiftyFMCG", "NiftyMedia", "NiftyEVAutomotive", "NiftyHousing", "NiftyPSEandCPSE", "MidSmallITTelecom", "Pharma"]
+TAGS = [TAG_ALL, "Midselect", "Smallcap", "AlphaQVLowVol", "Hospitals", "Energy", "TataGroup", "PrivateBank", "Tourism", "Hotels", "Metal", "NiftyNext50", "NonCyclicalConsumer", "OilGas", "CapitalMarket", "Shipping", "Infra", "Cement", "Spirits", "Luxury", "LifestyleFashion", "AutomationRobotics", "GoldLending", "ConsumerLoans", "HousingLargeTicketFinance", "MSMEMicrofinance", "ConsumerFinance", "NiftyMidcap50", "NiftyFMCG", "NiftyMedia", "NiftyEVAutomotive", "NiftyHousing", "NiftyPSEandCPSE", "MidSmallITTelecom", "Pharma", "NiftyIT"]
 
 
 def stocks_for_tag(tag: str) -> list:

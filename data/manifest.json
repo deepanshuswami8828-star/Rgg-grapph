@@ -1,5 +1,5 @@
 {
-  "version_id": "v20261210_205328",
+  "version_id": "v20261210_221151",
   "updated_at": "2026-12-10T20:53:28.823526+05:30",
   "status": "SUCCESS",
   "provider": "Yahoo Finance (yfinance)",
@@ -6777,6 +6777,36 @@
       "benchmark_version": "c01cf8dce57a4ed69d12e6a4518767a12aad0a6218d58bdd6dbcc58f6bc1ce13",
       "warnings": [],
       "flagged_moves": []
+    },
+    "HCLTECH.NS": {
+      "first_date": "2002-08-12",
+      "last_date": "2026-12-10",
+      "rows": 6048,
+      "sha256": "86dc79715b04c1d473419659d30d5c7931793e9e38aff1bab8d2f2e2c4557e91",
+      "fetched_at": "2026-12-10T22:11:51.735501+05:30",
+      "status": "VALID",
+      "benchmark_version": "c01cf8dce57a4ed69d12e6a4518767a12aad0a6218d58bdd6dbcc58f6bc1ce13",
+      "warnings": [],
+      "flagged_moves": []
+    },
+    "INFY.NS": {
+      "first_date": "1996-01-01",
+      "last_date": "2026-12-10",
+      "rows": 7773,
+      "sha256": "4be8d42be1a7b6a590a7692e16ca0c006aa3f87d0f32259c67fe0c443ad19ebc",
+      "fetched_at": "2026-12-10T22:11:51.735501+05:30",
+      "status": "VALID",
+      "benchmark_version": "c01cf8dce57a4ed69d12e6a4518767a12aad0a6218d58bdd6dbcc58f6bc1ce13",
+      "warnings": [
+        "Flagged move of -26.5% on 2003-04-10"
+      ],
+      "flagged_moves": [
+        {
+          "date": "2003-04-10",
+          "pct_change": -26.55,
+          "close": 28.19
+        }
+      ]
     }
   },
   "last_attempt": {

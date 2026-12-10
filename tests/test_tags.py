@@ -127,6 +127,9 @@ MIDSMALL_IT_TELECOM = ["AFFLE", "BHARTIHEXA", "BSOFT", "COFORGE", "E2E", "FSL", 
 # Pharma list (20 Nov 2026): stocks that passed all 3 data checks
 PHARMA = ["AARTIPHARM", "AJANTPHARM", "AKUMS", "ALIVUS", "ALKEM", "ANTHEM", "APLLTD", "AUROPHARMA", "BIOCON", "BLUEJET", "CAPLIPOINT", "CIPLA", "COHANCE", "CONCORDBIO", "CORONA", "DIVISLAB", "DRREDDY", "EMCURE", "ERIS", "GLAND", "GLAXO", "GRANULES", "JUBLPHARMA", "LAURUSLABS", "LUPIN", "MANKIND", "NATCOPHARM", "ONESOURCE", "PFIZER", "PPLPHARMA", "RUBICON", "SAILIFE", "SHILPAMED", "SUNPHARMA", "SYNGENE", "VIYASH", "WOCKPHARMA"]
 
+# Nifty IT list (10 Dec 2026): stocks that passed all 3 data checks
+NIFTY_IT = ["COFORGE", "HCLTECH", "INFY", "LTM", "MPHASIS", "OFSS", "PERSISTENT", "WIPRO"]
+
 
 def test_tag_membership():
     assert cfg.stocks_for_tag(cfg.TAG_ALL) == list(cfg.STOCKS)
@@ -170,6 +173,8 @@ def test_tag_membership():
     assert len(MIDSMALL_IT_TELECOM) == 37
     assert sorted(cfg.stocks_for_tag("Pharma")) == sorted(t + ".NS" for t in PHARMA)
     assert len(PHARMA) == 37
+    assert sorted(cfg.stocks_for_tag("NiftyIT")) == sorted(t + ".NS" for t in NIFTY_IT)
+    assert len(NIFTY_IT) == 8
 
 
 def test_every_tagged_stock_has_data():
